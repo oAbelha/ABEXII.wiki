@@ -85,7 +85,7 @@ desenvolvedores, tais como restrições legais.
 
 ### 2.2.1. Diagramas de casos de uso
 Modelo UML de Casos de Uso.
-(ADICIONAR DESCRIÇÃO MAIS GRÁFICO)
+![image](https://github.com/oAbelha/ABEXII/assets/148503844/0bf3a19f-dbad-47d0-95d5-900e6221274b)
 
 ### 2.2.2. Fluxos dos casos de uso
 Casos de Uso Expandidos e Diagramas de Atividades.
