@@ -31,9 +31,71 @@
 
 ***
 
-# 1. Introdução(Por fazer)
-## 1.1 Resumo do Projeto(por fazer)
-```diff
--A ser desenvolvido.
-```
+# 1. Introdução
+
+## 1.1. Resumo do Projeto - Descrição textual.  
+
+****  
+
+
+## 1.2. Plataforma de desenvolvimento
+
+
+**HTML, CSS, javascript.**
+
+## 1.3. Plataforma de operação
+
+**Computador ou celular com acesso à internet para acessar o site.**
+
+## 1.4. Definições e siglas
+
+
+# 1.5. Perspectiva do produto
+
+### 1.5.1. Modos de operação
+
+### 1.5.2. Requisitos de adaptação ao ambiente
+
+
+## 1.6. Funções do produto
+
+
+## 1.7. Características dos usuários
+
+
+## 1.8. Restrições
+Como Lei Geral de proteção de dados, por exemplo.
+Descrevem-se aqui aspectos técnicos e gerenciais que possam limitar as opções dos
+desenvolvedores, tais como restrições legais.
+
+## 1.9. Hipóteses de trabalho
+
+
+# 2. Requisitos específicos
+
+## 2.1. Interfaces externas
+
+### 2.1.1. Visão geral
+Descreve-se aqui, de forma detalhada, todas as entradas e saídas do produto.
+
+
+## 2.2. Requisitos funcionais
+
+### 2.2.1. Diagramas de casos de uso
+Modelo UML de Casos de Uso.
+
+
+### 2.2.2. Fluxos dos casos de uso
+Casos de Uso Expandidos e Diagramas de Atividades.
+
+## 2.3. Requisitos não-funcionais
+
+
+## 2.4. Objetos/Classes
+
+### 2.4.1. Modelo Conceitual
+
+
+
+# 4. Referências
 
