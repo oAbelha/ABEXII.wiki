@@ -34,8 +34,8 @@
 # 1. Introdução
 
 ## 1.1. Resumo do Projeto - Descrição textual.  
-
-****  
+(DESCREVER PROJETO)
+** **  
 
 
 ## 1.2. Plataforma de desenvolvimento
@@ -72,24 +72,26 @@ desenvolvedores, tais como restrições legais.
 
 
 # 2. Requisitos específicos
+(FAZER)
 
 ## 2.1. Interfaces externas
 
 ### 2.1.1. Visão geral
-Descreve-se aqui, de forma detalhada, todas as entradas e saídas do produto.
+(DESCRIÇÃO DO PRODUTO FINAL)
 
 
 ## 2.2. Requisitos funcionais
+(FAZER)
 
 ### 2.2.1. Diagramas de casos de uso
 Modelo UML de Casos de Uso.
-
+(ADICIONAR DESCRIÇÃO MAIS GRÁFICO)
 
 ### 2.2.2. Fluxos dos casos de uso
 Casos de Uso Expandidos e Diagramas de Atividades.
 
 ## 2.3. Requisitos não-funcionais
-
+(FAZER)
 
 ## 2.4. Objetos/Classes
 
