@@ -95,7 +95,7 @@ Dependências:
 
 ### 2.2.1. Diagramas de casos de uso
 Modelo UML de Casos de Uso.
-![image](https://github.com/oAbelha/ABEXII/assets/148505989/12080521-c130-4eeb-a4cd-bdf258fc2bf7)
+#![image](https://github.com/oAbelha/ABEXII/assets/148505989/12080521-c130-4eeb-a4cd-bdf258fc2bf7)
 
 ### 2.2.2. Fluxos dos casos de uso
 Casos de Uso Expandidos e Diagramas de Atividades.
