@@ -89,9 +89,9 @@ Início: separação e coleta de lixo:
  
 Dependências:
 
-Os coletores dependem dos moradores para a separação adequada dos lixo.
-Os coletores dependem dos lixos estarem nos pontos de coleta corretamente e dos pontos de coleta estarem com lixo para evitar viagens desnecessárias.
-Os moradores dependem dos pontos de coleta e lixeiras estarem em bom estado e não estarem cheias
+- Os coletores dependem dos moradores para a separação adequada dos lixo.
+- Os coletores dependem dos lixos estarem nos pontos de coleta corretamente e dos pontos de coleta estarem com lixo para evitar viagens desnecessárias.
+- Os moradores dependem dos pontos de coleta e lixeiras estarem em bom estado e não estarem cheias
 
 ### 2.2.1. Diagramas de casos de uso
 Modelo UML de Casos de Uso.
