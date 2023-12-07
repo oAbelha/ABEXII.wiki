@@ -54,14 +54,12 @@
 
 ### 1.5.1. Modos de operação
 
-### 1.5.2. Requisitos de adaptação ao ambiente
-
 
 ## 1.6. Funções do produto
-
+Agilizar e complementar o sistema de coleta de lixo atual
 
 ## 1.7. Características dos usuários
-
+Morador que usufrua do sistema de coleta de lixo, provido pela prefeitura
 
 ## 1.8. Restrições
 Como Lei Geral de proteção de dados, por exemplo.
