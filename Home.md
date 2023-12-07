@@ -48,18 +48,18 @@
 **Computador ou celular com acesso à internet para acessar o site.**
 
 ## 1.4. Definições e siglas
-
+(se usar, completar)
 
 # 1.5. Perspectiva do produto
 
 ### 1.5.1. Modos de operação
-
+(FAZER)
 
 ## 1.6. Funções do produto
-Agilizar e complementar o sistema de coleta de lixo atual
+Agilizar e complementar o sistema de coleta de lixo atual.
 
 ## 1.7. Características dos usuários
-Morador que usufrua do sistema de coleta de lixo, provido pela prefeitura
+Morador que usufrua do sistema de coleta de lixo, provido pela prefeitura.
 
 ## 1.8. Restrições
 Como Lei Geral de proteção de dados, por exemplo.
@@ -73,7 +73,7 @@ desenvolvedores, tais como restrições legais.
 (FAZER)
 
 ## 2.1. Interfaces externas
-
+(se necessário, completar)
 ### 2.1.1. Visão geral
 (DESCRIÇÃO DO PRODUTO FINAL)
 
