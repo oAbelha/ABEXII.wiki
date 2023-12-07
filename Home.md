@@ -102,7 +102,7 @@ Casos de Uso Expandidos e Diagramas de Atividades.
 (FAZER)
 
 ## 2.4. Objetos/Classes
-1[image](https://github.com/oAbelha/ABEXII/blob/main/ClassDomain.jfif)
+![](https://github.com/oAbelha/ABEXII/blob/main/ClassDomain.jfif)
 ### 2.4.1. Modelo Conceitual
 
 
