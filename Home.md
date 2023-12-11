@@ -34,9 +34,8 @@
 # 1. Introdução
 
 ## 1.1. Resumo do Projeto - Descrição textual.  
-
-Projeto com o intuito de implantar lixeiras inteligentes na cidade e facilitar o trabalho dos catadores e moradores melhorando o processo desde o lixo depositado pelo morador até o descarte desse lixo.
-O projeto contará com um aplicativo para gerenciar todas as lixeiras e também para controlar em geral.
+Projeto com o intuito de implantar lixeiras inteligentes na cidade e facilitar o trabalho dos catadores e moradores, melhorando o processo desde o lixo depositado pelo morador, até o descarte desse lixo.
+O projeto contará com um aplicativo para gerenciar todas as lixeiras e também para controle em geral.
 
 
 ## 1.2. Plataforma de desenvolvimento
@@ -54,7 +53,6 @@ O projeto contará com um aplicativo para gerenciar todas as lixeiras e também 
 # 1.5. Perspectiva do produto
 
 ### 1.5.1. Modos de operação
-
 A lixeira ficará espalhadas pela cidade armazenando o lixo e notificando no sistema os dados.
 O aplicativo será desenvolvido e será disponibilizado principalmente para os motoristas para acompanhar as demandas e para as pessoas caso tenha alguma demanda extra.
 
@@ -102,7 +100,6 @@ Dependências:
 Casos de Uso Expandidos e Diagramas de Atividades.
 
 ## 2.3. Requisitos não-funcionais
-
 - Usabilidade
 - Ótimo desempenho
 - Politica de segurança de dados (LGPD)
