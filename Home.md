@@ -67,6 +67,25 @@ Como Lei Geral de proteção de dados, por exemplo.
 Descrevem-se aqui aspectos técnicos e gerenciais que possam limitar as opções dos
 desenvolvedores, tais como restrições legais.
 
+- Privacidade desde a Concepção (Privacy By Design).
+
+(i) proativo, e não reativo; preventivo, e não corretivo;
+(ii) privacidade por padrão;
+(iii) privacidade incorporada ao projeto (design);
+(iv) funcionalidade total;
+(v) segurança ponta a ponta — proteção do ciclo de vida dos dados;
+(vi) visibilidade e transparência;
+
+- Padrões técnicos de segurança valorizados pelas autoridades europeias.
+
+(i) monitoramento de contas de usuário privilegiados;
+(ii) monitoramento do acesso e uso de bancos de dados com dados pessoais;
+(iii) implementação de hardening de servidores, para evitar acesso a contas de administradores ou super usuários;
+(iv) encriptação de dados pessoais e dados pessoais sensíveis;
+(v) controle de acesso rígido para aplicações, com base na necessidade e remoção de acesso quando não for mais necessário;
+(vi)registro de tentativas de login sem sucesso;
+(vii) teste de invasão frequentes;
+
 ## 1.9. Hipóteses de trabalho
 
 
