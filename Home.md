@@ -90,7 +90,6 @@ desenvolvedores, tais como restrições legais.
 
 
 # 2. Requisitos específicos
-(FAZER)
 
 ## 2.1. Interfaces externas
 (se necessário, completar)
