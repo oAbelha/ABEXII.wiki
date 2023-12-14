@@ -128,8 +128,7 @@ Casos de Uso Expandidos e Diagramas de Atividades.
 
 ## 2.4. Objetos/Classes
 ### 2.4.1. Modelo de Domínio
-
-![](https://github.com/oAbelha/ABEXII/blob/main/ClassDomain.jfif)
+![](https://github.com/oAbelha/ABEXII/blob/main/Modelo%20conceitual.png)
 
 ## 3.0. Métricas de Escopo
 ![](https://github.com/oAbelha/ABEXII/blob/main/WP1.jpeg)
