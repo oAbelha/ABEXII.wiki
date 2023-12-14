@@ -52,7 +52,7 @@ O projeto contará com um aplicativo para gerenciar todas as lixeiras e também 
 # 1.5. Perspectiva do produto
 
 ### 1.5.1. Modos de operação
-As lixeiras serão espalhadas pela cidade armazenando o lixo e notificando os dados no sistema.
+As lixeiras serão implantadas pela cidade armazenando o lixo e notificando os dados no sistema.
 O aplicativo será desenvolvido e será disponibilizado principalmente para os motoristas para acompanhar as demandas e para as pessoas caso tenha alguma demanda extra.
 
 ## 1.6. Funções do produto
