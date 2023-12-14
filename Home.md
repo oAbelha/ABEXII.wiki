@@ -48,7 +48,6 @@ O projeto contará com um aplicativo para gerenciar todas as lixeiras e também 
 **Computador ou celular com acesso à internet para acessar o site.**
 
 ## 1.4. Definições e siglas
-(se usar, completar)
 
 # 1.5. Perspectiva do produto
 
@@ -85,8 +84,6 @@ desenvolvedores, tais como restrições legais.
 (v) controle de acesso rígido para aplicações, com base na necessidade e remoção de acesso quando não for mais necessário;
 (vi)registro de tentativas de login sem sucesso;
 (vii) teste de invasão frequentes;
-
-## 1.9. Hipóteses de trabalho
 
 
 # 2. Requisitos específicos
