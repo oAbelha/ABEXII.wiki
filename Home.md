@@ -131,7 +131,7 @@ Casos de Uso Expandidos e Diagramas de Atividades.
 
 ![](https://github.com/oAbelha/ABEXII/blob/main/ClassDomain.jfif)
 
-### 3.0 Métricas de Escopo
+## 3.0. Métricas de Escopo
 ![](https://github.com/oAbelha/ABEXII/blob/main/WP1.jpeg)
 ![](https://github.com/oAbelha/ABEXII/blob/main/WP2.jpeg)
 
