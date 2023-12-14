@@ -66,10 +66,10 @@ Como Lei Geral de proteção de dados, por exemplo.
 Descrevem-se aqui aspectos técnicos e gerenciais que possam limitar as opções dos
 desenvolvedores, tais como restrições legais.
 
-Privacidade desde a Concepção (Privacy By Design).
+- Privacidade desde a Concepção (Privacy By Design).
 
-- Proativo, e não reativo; preventivo, e não corretivo;
-- Privacidade por padrão;
+(i)Proativo, e não reativo; preventivo, e não corretivo;
+(ii)Privacidade por padrão;
 (iii) privacidade incorporada ao projeto (design);
 (iv) funcionalidade total;
 (v) segurança ponta a ponta — proteção do ciclo de vida dos dados;
