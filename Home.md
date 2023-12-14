@@ -91,11 +91,14 @@ desenvolvedores, tais como restrições legais.
 
 # 2. Requisitos específicos
 
-## 2.1. Interfaces externas
-(se necessário, completar)
-### 2.1.1. Visão geral
-(DESCRIÇÃO DO PRODUTO FINAL)
+## 2.1. Interfaces
+![](https://github.com/oAbelha/ABEXII/blob/main/Wire1.jfif)
+![](https://github.com/oAbelha/ABEXII/blob/main/Wire2.jfif)
+![](https://github.com/oAbelha/ABEXII/blob/main/Wire3.jfif)
+![](https://github.com/oAbelha/ABEXII/blob/main/Wire4.jfif)
+![](https://github.com/oAbelha/ABEXII/blob/main/Wire5.jfif)
 
+### 2.1.1. Visão geral
 
 ## 2.2. Requisitos funcionais
 Título: Coleta de lixo urbana
@@ -130,9 +133,5 @@ Casos de Uso Expandidos e Diagramas de Atividades.
 ### 2.4.1. Modelo de Domínio
 
 ![](https://github.com/oAbelha/ABEXII/blob/main/ClassDomain.jfif)
-### 2.4.2. Modelo Conceitual
 
-
-
-# 4. Referências
 
